@@ -1,0 +1,22 @@
+# Arduino
+.arduino15/
+.build/
+build/
+*.bin
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+*.d
+*.tmp
+
+# VS Code
+.vscode/
+.pio/
+.history/
+
+# OS
+.DS_Store
+Thumbs.db
